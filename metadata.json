@@ -1,0 +1,7 @@
+{
+  "name": "NailGlow AI - Provador Virtual",
+  "description": "Prove esmaltes virtualmente, receba recomendações baseadas no seu tom de pele e encontre produtos reais usando IA.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
